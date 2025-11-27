@@ -1,9 +1,9 @@
-## Применение автотестов с использованием Cypress и Allure отчетов
+## Применение автотестов с использованием Cypress и NeonDB
 
 ## Структура проекта
 
 ```
-aqa-automation/
+Cypress/
 │
 ├── allure-report/
 ├── cypress/
